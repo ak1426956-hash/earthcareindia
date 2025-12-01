@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EarthCare India</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f2ec;
+      color: #333;
+    }
+    header {
+      background: #4b6b3c;
+      padding: 20px;
+      text-align: center;
+      color: white;
+    }
+    nav {
+      background: #3d5630;
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    h2 {
+      color: #4b6b3c;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      background: #3d5630;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>EarthCare India</h1>
+    <p>Animals | Environment | Education</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#volunteer">Volunteer</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <h2>Welcome to EarthCare India</h2>
+    <p>We are a start-up NGO based in Delhi working for animal welfare, environmental clean-up, and education for underprivileged children.</p>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>EarthCare India began with a simple thought: to build a kinder and cleaner community. Our mission is to protect animals, clean our surroundings, and provide learning support to children in need.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Our Projects</h2>
+    <h3>Animal Care Program</h3>
+    <p>Feeding, first-aid support, and awareness for stray animals.</p>
+
+    <h3>Clean-Up & Environment Program</h3>
+    <p>Street clean-up drives, plantation work, and plastic-free awareness.</p>
+
+    <h3>Education Support Program</h3>
+    <p>Books distribution, tutoring support, and skill-building activities for children.</p>
+  </section>
+
+  <section id="volunteer">
+    <h2>Volunteer With Us</h2>
+    <p>Join us in our work to help animals, clean the environment, and support education. Anyone can volunteer.</p>
+    <p><strong>Phone/WhatsApp:</strong> 85277 08996</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Location:</strong> Delhi NCR</p>
+    <p><strong>Email:</strong> earthcareindia.ngo@gmail.com</p>
+    <p><strong>Phone:</strong> 85277 08996</p>
+  </section>
+
+  <footer>
+    <p>© 2025 EarthCare India | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
